@@ -1,12 +1,9 @@
 # Olá, sou o Adryan (ou Peanut Candy)👋
 
-<!--
-**PeanutCandyButWithMeat/PeanutCandyButWithMeat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
+## Sobre mim
 - 🔭 Estou trabalhando em: traduções de software livre
 - 🌱 Aprendendo: TypeScript e testes automatizados
+<!--
 - 👯 I’m looking to collaborate on ...
 - 🤔 I’m looking for help with ...
 - 💬 Ask me about ...
