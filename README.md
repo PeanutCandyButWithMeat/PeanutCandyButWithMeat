@@ -33,8 +33,8 @@
 ## 📊 GitHub Statistics
 
 <p align="center">
-  <img src="https://ghstats.dev/api/card?username=PeanutCandyButWithMeat&bg_color=82341A&title_color=FFE3BA&text_color=FFE3BA&icon_color=FFBC43&border_color=FFBC43" height="180" />
-  <img src="https://ghstats.dev/api/langs?username=PeanutCandyButWithMeat&bg_color=82341A&title_color=FFE3BA&text_color=FFE3BA&layout=compact" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api?username=PeanutCandyButWithMeat&bg_color=82341A&title_color=FFE3BA&text_color=FFE3BA&icon_color=FFBC43&border_color=82341A&hide_border=true" height="180" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=PeanutCandyButWithMeat&bg_color=82341A&title_color=FFE3BA&text_color=FFE3BA&layout=compact&langs_count=6&hide_border=true" height="180" />
 </p>
 
 <p align="center">
