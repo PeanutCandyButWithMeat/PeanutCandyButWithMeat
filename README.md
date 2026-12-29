@@ -21,3 +21,24 @@ Sou graduando em Ciências Sociais e gosto de me envolver com diferentes áreas 
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+
+
+## 📊 GitHub Statistics
+
+<p align="center">
+  <img src="https://ghstats.dev/api/card?username=PeanutCandyButWithMeat&theme=tokyonight" height="180" />
+  <img src="https://ghstats.dev/api/langs?username=PeanutCandyButWithMeat&theme=tokyonight&layout=compact" height="180" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com/?user=PeanutCandyButWithMeat&theme=tokyonight" />
+</p>
+
+## 🛠️ Technologies & Tools
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
+</p>
