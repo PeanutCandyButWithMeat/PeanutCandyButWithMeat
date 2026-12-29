@@ -4,7 +4,7 @@
 
 # Olá, sou o Adryan (ou Peanut Candy) 👋
 
-*Graduando em Ciências Sociais, interessado no encontro entre conhecimento, tecnologia, linguagem e produção intelectual.*
+*Graduando em Ciências Sociais, interessado em múltiplos tipos de conhecimento.*
 
 <br>
 
